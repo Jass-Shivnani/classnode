@@ -91,11 +91,13 @@
 
   <script>
     const urlParams = new URLSearchParams(window.location.search);
-    const code = urlParams.get('code') || window.location.pathname.split('/').filter(Boolean).pop() || 'CLASS';
+    const pathSegment = window.location.pathname.split('/').filter(Boolean).pop() || '';
+    const isHtmlPage = pathSegment.toLowerCase().endsWith('.html');
+    const code = urlParams.get('code') || (!isHtmlPage ? pathSegment : '') || 'CLASS';
     const cleanCode = code.toUpperCase().replace(/[^A-Z0-9]/g, '');
-    
+
     document.getElementById('invite-code').textContent = cleanCode || 'CLASS';
-    
+
     const openBtn = document.getElementById('open-app-btn');
     if (cleanCode && cleanCode !== 'CLASS' && cleanCode !== 'JOIN') {
       openBtn.href = 'classnode://join/' + cleanCode;

@@ -2,26 +2,80 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ClassNode — Never calculate attendance in your head again</title>
-    <meta name="description" content="Visual attendance tracking, smart bunk predictions, and shared class timetables — unified in one elegant app built for college students. 100% free and offline-first." />
-    <meta name="theme-color" content="#050810" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ClassNode: Your college day, minus the noise</title>
+    <meta
+      name="description"
+      content="Stop digging through noisy class chats for one cancelled lecture. ClassNode puts today's classes, safe skips, shared deadlines, and subject notes in one calm app."
+    />
+    <link rel="canonical" href="https://classnode.app/" />
+    <meta name="theme-color" content="#F2F5FA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#07090D" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index, follow" />
 
-    <!-- OpenGraph / Social Sharing -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ClassNode" />
     <meta property="og:url" content="https://classnode.app/" />
-    <meta property="og:title" content="ClassNode — Never calculate attendance in your head again" />
-    <meta property="og:description" content="Track classes visually, know exactly how many lectures you can safely bunk, and sync your entire semester schedule in 1 scan." />
-    <meta property="og:image" content="https://classnode.app/logo.svg" />
+    <meta property="og:title" content="ClassNode: Your college day, minus the noise" />
+    <meta
+      property="og:description"
+      content="One calm app for today's classes, safe skips, shared deadlines, and subject notes."
+    />
+    <meta property="og:image" content="https://classnode.app/og-card.png" />
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:title" content="ClassNode — Never calculate attendance in your head again" />
-    <meta property="twitter:description" content="Track classes visually, know exactly how many lectures you can safely bunk, and sync your entire semester schedule in 1 scan." />
-    <meta property="twitter:image" content="https://classnode.app/logo.svg" />
-    <script type="module" crossorigin src="/assets/index-B9EXtqdW.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BOgTpiqJ.css">
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ClassNode: Your college day, minus the noise" />
+    <meta
+      name="twitter:description"
+      content="One calm app for today's classes, safe skips, shared deadlines, and subject notes."
+    />
+    <meta name="twitter:image" content="https://classnode.app/og-card.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="apple-touch-icon" href="/og-card.png" />
+    <link
+      rel="preload"
+      href="/fonts/google_sans_flex.woff2"
+      as="font"
+      type="font/woff2"
+      fetchpriority="high"
+      crossorigin
+    />
+
+    <!-- Prevent white/dark flash before React hydrates -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("cn-theme");
+          var dark =
+            saved === "dark" ||
+            (saved !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "ClassNode",
+        "applicationCategory": "EducationApplication",
+        "operatingSystem": "Android, iOS, Desktop",
+        "url": "https://classnode.app/",
+        "description": "One calm app for college timetables, private attendance tracking, shared deadlines, and subject notes.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CRY9ylUF.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-yekhZIDj.css">
   </head>
   <body>
     <div id="root"></div>
