@@ -108,7 +108,7 @@
         <span class="doc-eyebrow">Legal</span>
         <h1 class="doc-title">Privacy Policy</h1>
         <p class="doc-lead">How ClassNode collects, uses, stores, and safeguards your personal information.</p>
-        <p class="doc-meta">Last updated: August 2026</p>
+        <p class="doc-meta">Last updated: December 2026</p>
       </div>
 
       <div class="doc-grid">
@@ -137,10 +137,13 @@
           <section class="doc-section" id="collect">
             <h2>2. Information We Collect</h2>
             <ul>
-              <li><strong>Account Information:</strong> When signing in with Google or Email, we collect your name, email address, and profile photo provided by your authentication provider.</li>
+              <li><strong>Account Information:</strong> When signing in with Google, Apple, or Email, we collect your name, email address, user ID, and optional profile photo/bio. Within a shared class, other members may see your display name, avatar, bio, and (unless restricted by class admin settings) email address.</li>
               <li><strong>Academic Data:</strong> Class schedules, subject names, attendance records, assignments, and notes that you enter or sync.</li>
-              <li><strong>Cloud &amp; Drive Data:</strong> If you enable Google Drive sync, note attachments and backups are stored securely within your own Google Drive application folder.</li>
-              <li><strong>Crash &amp; Performance Logs:</strong> Anonymous crash reports and performance metrics collected via Firebase Crashlytics to diagnose bugs and improve app stability.</li>
+              <li><strong>Optional Proof of Attendance (Local Only):</strong> If you enable Proof of Attendance, photos and optional GPS coordinates are captured strictly on-device and stored locally (encrypted in your private backups if you opt in to include proofs).</li>
+              <li><strong>Cloud, Drive &amp; iCloud Data:</strong> If you enable Google Drive sync (using only app-scoped <code>drive.file</code> and <code>drive.appdata</code> permissions) or Apple iCloud on iOS, backups and files you explicitly create or pick with ClassNode are stored inside your own Google Drive or iCloud account.</li>
+              <li><strong>Profile Avatars:</strong> Custom uploaded profile photos are stored via Cloudflare Workers KV (<code>avatars.classnode.app</code>) and removed when you delete your account.</li>
+              <li><strong>Advertising Data (Free Tier):</strong> On the free tier, Google AdMob may process device identifiers (such as the Advertising ID) and ad interaction signals to serve and measure ads in accordance with Google's policies. Pro users do not see ads.</li>
+              <li><strong>Crash &amp; Performance Logs:</strong> Crash reports and technical diagnostics collected via Firebase Crashlytics (associated with your random Firebase user ID only, never your email address) to diagnose bugs and improve stability.</li>
             </ul>
           </section>
 
@@ -158,14 +161,18 @@
             <h2>4. Third-Party Services</h2>
             <p>ClassNode relies on trusted industry-standard infrastructure:</p>
             <ul>
-              <li><strong>Google Firebase:</strong> Authentication, Cloud Firestore synchronization, and Crashlytics. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" class="text-link">Firebase Privacy Policy</a>)</li>
-              <li><strong>Google Drive API:</strong> User-controlled note backup and storage. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-link">Google Privacy Policy</a>)</li>
+              <li><strong>Google Firebase:</strong> Authentication, Cloud Firestore synchronization, App Check, and Crashlytics. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer" class="text-link">Firebase Privacy Policy</a>)</li>
+              <li><strong>Google Drive API / Apple iCloud:</strong> User-controlled backups and app-scoped note storage. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-link">Google Privacy Policy</a> &middot; <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer" class="text-link">Apple Privacy Policy</a>)</li>
+              <li><strong>Cloudflare Workers &amp; KV:</strong> Secure hosting and delivery of custom profile avatars (<code>avatars.classnode.app</code>) and website analytics (cookieless). (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer" class="text-link">Cloudflare Privacy Policy</a>)</li>
+              <li><strong>Google AdMob:</strong> Serving ads on the free tier. (<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" class="text-link">Google Ads Privacy</a>)</li>
+              <li><strong>RevenueCat:</strong> In-app purchase receipt verification and entitlement management. (<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer" class="text-link">RevenueCat Privacy Policy</a>)</li>
             </ul>
           </section>
 
           <section class="doc-section" id="retention">
             <h2>5. Data Retention &amp; Deletion</h2>
-            <p>Your data is stored locally on your device and in your cloud storage for as long as you maintain your account. You can permanently delete your account and all associated data at any time from within the app settings or by visiting our <a href="/delete-data.html" class="text-link">Account &amp; Data Deletion Request Page</a>.</p>
+            <p>Your data is stored locally on your device and in your cloud storage for as long as you maintain your account. Deleting your account permanently removes your profile, avatar, group memberships, uploaded shared notes/files, created assignments, suggestions, and join requests immediately from our servers. You can delete your account anytime in app settings or via our <a href="/delete-data.html" class="text-link">Account &amp; Data Deletion Page</a>.</p>
+            <p>ClassNode is intended for college and university students (16+ / meeting the minimum digital consent age in your country). We do not knowingly collect personal information from children under 13.</p>
           </section>
 
           <section class="doc-section" id="contact">

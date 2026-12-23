@@ -126,7 +126,7 @@
 
         <article class="reading-col">
           <div class="callout-line" role="alert">
-            <strong>Permanent action:</strong> Deleting your account removes all your cloud-synced classes, attendance history, assignments, and shared group memberships from our servers within 30 days.
+            <strong>Permanent action:</strong> Deleting your account removes your authentication record, profile, avatar, group memberships, uploaded shared notes/files, created assignments, suggestions, and join requests immediately (manual email requests are processed within 30 days).
           </div>
 
           <section class="doc-section" id="in-app">
@@ -144,7 +144,7 @@
             <h2>Request deletion by email</h2>
             <p>If you uninstalled the app or cannot log in, fill in your account email below to draft a deletion request in your mail app:</p>
 
-            <form id="delete-form" action="mailto:privacy@classnode.app?subject=Account%20and%20Data%20Deletion%20Request" method="POST" enctype="text/plain" class="form-stack">
+            <form id="delete-form" action="mailto:support@classnode.app?subject=Account%20and%20Data%20Deletion%20Request" method="POST" enctype="text/plain" class="form-stack">
               <div class="form-group">
                 <label for="email" class="form-label">Account email</label>
                 <input type="email" id="email" name="Email" class="form-input" placeholder="student@example.com" required autocomplete="email" />
@@ -159,7 +159,7 @@
             </form>
 
             <p style="margin-top: 16px; font-size: 13.5px; color: var(--cn-ink-muted);">
-              Mail app did not open? Email <a href="mailto:privacy@classnode.app?subject=Account%20and%20Data%20Deletion%20Request" class="text-link">privacy@classnode.app</a> directly with your account email.
+              Mail app did not open? Email <a href="mailto:support@classnode.app?subject=Account%20and%20Data%20Deletion%20Request" class="text-link">support@classnode.app</a> directly with your account email.
             </p>
           </section>
         </article>
@@ -198,7 +198,7 @@
             (reason ? "\nReason: " + reason : "") +
             "\n\nPlease permanently delete my ClassNode account and associated data.";
           window.location.href =
-            "mailto:privacy@classnode.app?subject=" +
+            "mailto:support@classnode.app?subject=" +
             encodeURIComponent("Account and Data Deletion Request") +
             "&body=" +
             encodeURIComponent(body);
