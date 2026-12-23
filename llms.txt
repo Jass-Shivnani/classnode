@@ -1,0 +1,18 @@
+# ClassNode
+
+> One calm app for college timetables, private attendance tracking, shared deadlines, and subject notes on Android, iOS, and Desktop.
+
+## Key Features
+- **Today / Attendance:** One-tap Present, Absent, or Off marking that works offline. Attendance stays private to each student.
+- **Smart Timetable:** Join your class once and filter down to only your batch and electives, showing real free breaks between classes.
+- **Attendance Calendar:** Preview how skipping upcoming days affects your attendance percentage before deciding to miss class.
+- **Shared Deadlines:** Class deadlines are added once and synced to everyone; marking a task done only ticks it off for you.
+- **Subject Notebooks:** Organize shared class files and personal notes inside subject folders and a quick scratchpad.
+- **Join Your Class:** Connect to a shared class hub once to skip manual timetable and subject setup.
+
+## Links
+- [Website](https://classnode.app/)
+- [Download Releases](https://github.com/Jass-Shivnani/classnode/releases)
+- [Privacy Policy](https://classnode.app/privacy.html)
+- [Terms of Service](https://classnode.app/terms.html)
+- [Delete Data](https://classnode.app/delete-data.html)
