@@ -1,6 +1,6 @@
 # ClassNode
 
-> One calm app for college timetables, private attendance tracking, shared deadlines, and subject notes on Android, iOS, and Desktop.
+> One calm app for college timetables, private attendance tracking, shared deadlines, and subject notes on Android and iOS.
 
 ## Key Features
 - **Today / Attendance:** One-tap Present, Absent, or Off marking that works offline. Attendance stays private to each student.
@@ -10,9 +10,15 @@
 - **Subject Notebooks:** Organize shared class files and personal notes inside subject folders and a quick scratchpad.
 - **Join Your Class:** Connect to a shared class hub once to skip manual timetable and subject setup.
 
-## Links
-- [Website](https://classnode.app/)
-- [Download Releases](https://github.com/Jass-Shivnani/classnode/releases)
-- [Privacy Policy](https://classnode.app/privacy.html)
-- [Terms of Service](https://classnode.app/terms.html)
-- [Delete Data](https://classnode.app/delete-data.html)
+## Pages
+- [Home](https://classnode.app/): Interactive overview of ClassNode.
+- [Download](https://classnode.app/download.html): Android (GitHub Releases) and iOS availability.
+- [75% Attendance Calculator](https://classnode.app/attendance-calculator.html): Free browser calculator for safe skips and recovery streaks.
+- [FAQ](https://classnode.app/faq.html): Straight answers on privacy, offline mode, class invites, shared notes, and backups.
+- [Changelog](https://classnode.app/changelog.html): Real shipped updates and links to release tags.
+- [About](https://classnode.app/about.html): Creator attribution (Jass Shivnani) and why ClassNode exists.
+- [Support](https://classnode.app/support.html): Email support, bug reporting, and account help.
+- [Privacy Policy](https://classnode.app/privacy.html): Data collection, storage, Firebase, and Google Drive policies.
+- [Terms of Service](https://classnode.app/terms.html): Terms governing ClassNode apps, shared groups, and purchases.
+- [Delete Data](https://classnode.app/delete-data.html): Instant in-app and email account deletion instructions.
+- [GitHub Releases](https://github.com/Jass-Shivnani/classnode/releases): Published binary releases.

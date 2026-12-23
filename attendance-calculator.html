@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>75% Attendance Calculator: How Many Classes Can I Skip? | ClassNode</title>
+    <meta
+      name="description"
+      content="Free college attendance calculator. Check your current percentage, see how many classes you can safely skip, or find how many straight lectures you need to hit 75%."
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://classnode.app/attendance-calculator.html" />
+    <meta name="theme-color" content="#F5F7FB" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#080B10" media="(prefers-color-scheme: dark)" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ClassNode" />
+    <meta property="og:url" content="https://classnode.app/attendance-calculator.html" />
+    <meta property="og:title" content="75% Attendance Calculator: How Many Classes Can I Skip?" />
+    <meta
+      property="og:description"
+      content="Fast, free, ad-free attendance calculator. Know instantly if you can skip Friday morning or need a comeback streak."
+    />
+    <meta property="og:image" content="https://classnode.app/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ClassNode 75% Attendance Calculator" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="75% Attendance Calculator | ClassNode" />
+    <meta
+      name="twitter:description"
+      content="Check your attendance percentage and safe skips in two seconds."
+    />
+    <meta name="twitter:image" content="https://classnode.app/og-card.png" />
+    <meta name="twitter:image:alt" content="ClassNode 75% Attendance Calculator" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link
+      rel="preload"
+      href="/fonts/google_sans_flex.woff2"
+      as="font"
+      type="font/woff2"
+      fetchpriority="high"
+      crossorigin
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("cn-theme");
+          var dark =
+            saved === "dark" ||
+            (saved !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="/subpage.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ClassNode 75% Attendance Calculator",
+        "url": "https://classnode.app/attendance-calculator.html",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "description": "Free online college attendance calculator to check your current percentage, safe skips, and classes needed to reach 75% or any custom target.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="/" class="brand-link">
+          <img src="/logo.svg" alt="" width="25" height="25" />
+          <span class="brand-name">ClassNode</span>
+        </a>
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle-btn"
+            data-theme-toggle
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+          >
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2.5v2M12 19.5v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2.5 12h2M19.5 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <a
+            href="https://github.com/Jass-Shivnani/classnode/releases"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="header-cta"
+          >
+            <span class="cta-label-full">Get ClassNode</span>
+            <span class="cta-label-short">Get app</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7" />
+              <path d="M8 7h9v9" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="editorial-main">
+      <div class="doc-header">
+        <span class="doc-eyebrow">Free Tool</span>
+        <h1 class="doc-title">75% Attendance Calculator</h1>
+        <p class="doc-lead">
+          Find out if you can skip Friday morning or if you owe the front row a comeback streak.
+        </p>
+      </div>
+
+      <section class="calc-layout" aria-label="Attendance calculator">
+        <!-- Inputs -->
+        <div>
+          <div class="calc-field">
+            <div class="calc-label-row">
+              <label for="calc-attended" class="calc-label">Classes attended</label>
+              <span class="calc-hint">Present so far</span>
+            </div>
+            <div class="stepper">
+              <button type="button" class="stepper-btn" data-for="calc-attended" data-step="-1" aria-label="Decrease classes attended">&minus;</button>
+              <input id="calc-attended" class="stepper-input" type="number" min="0" inputmode="numeric" value="25" />
+              <button type="button" class="stepper-btn" data-for="calc-attended" data-step="1" aria-label="Increase classes attended">+</button>
+            </div>
+          </div>
+
+          <div class="calc-field">
+            <div class="calc-label-row">
+              <label for="calc-total" class="calc-label">Total classes held</label>
+              <span class="calc-hint">Attended + missed</span>
+            </div>
+            <div class="stepper">
+              <button type="button" class="stepper-btn" data-for="calc-total" data-step="-1" aria-label="Decrease total classes">&minus;</button>
+              <input id="calc-total" class="stepper-input" type="number" min="0" inputmode="numeric" value="30" />
+              <button type="button" class="stepper-btn" data-for="calc-total" data-step="1" aria-label="Increase total classes">+</button>
+            </div>
+          </div>
+
+          <div class="calc-field">
+            <div class="calc-label-row">
+              <span class="calc-label">Target percentage</span>
+              <span class="calc-hint">Your college rule</span>
+            </div>
+            <div class="target-pills" role="group" aria-label="Target attendance percentage">
+              <button type="button" class="target-pill" data-target="65" aria-pressed="false">65%</button>
+              <button type="button" class="target-pill" data-target="70" aria-pressed="false">70%</button>
+              <button type="button" class="target-pill is-active" data-target="75" aria-pressed="true">75%</button>
+              <button type="button" class="target-pill" data-target="80" aria-pressed="false">80%</button>
+              <button type="button" class="target-pill" data-target="85" aria-pressed="false">85%</button>
+              <input
+                id="calc-custom-target"
+                class="target-custom"
+                type="number"
+                min="1"
+                max="100"
+                inputmode="decimal"
+                placeholder="Custom"
+                aria-label="Custom target percentage"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Verdict -->
+        <div class="calc-result" aria-live="polite">
+          <div class="result-pct is-safe" id="result-pct">83.3%</div>
+          <div class="result-meter" aria-hidden="true">
+            <div class="result-bar is-safe" id="result-bar" style="width: 83.3%;"></div>
+            <div class="result-tick" id="result-tick" style="left: 75%;"></div>
+            <div class="result-tick-label" id="result-tick-label" style="left: 75%;">75% goal</div>
+          </div>
+
+          <h2 class="result-verdict" id="result-verdict">Skip 3 classes safely</h2>
+          <p class="result-quip" id="result-quip">
+            Missing the next 3 still keeps you at 75.8%. Your bed approves.
+          </p>
+
+          <div class="whatif-row">
+            <span class="whatif-label">What if tomorrow happens?</span>
+            <button type="button" class="btn btn-ghost" id="whatif-attended" style="height: 38px; padding: 0 15px; font-size: 13.5px;">+1 Attended</button>
+            <button type="button" class="btn btn-ghost" id="whatif-missed" style="height: 38px; padding: 0 15px; font-size: 13.5px;">+1 Missed</button>
+            <button type="button" class="btn-copy-quiet" id="calc-reset" style="height: 38px; border-color: transparent;">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subtle ClassNode bridge -->
+      <section class="calc-bridge">
+        <p>
+          <strong>Done typing these numbers every Sunday night?</strong>
+          ClassNode tracks every subject privately and tells you before you cut it too close.
+        </p>
+        <a href="/download.html" class="btn btn-primary">Get ClassNode</a>
+      </section>
+
+      <!-- Helpful context for students & search engines -->
+      <section style="padding-top: 44px;">
+        <div class="doc-grid">
+          <aside class="doc-aside">
+            <div class="toc-label">The math</div>
+            <p class="aside-note" style="margin-top: 0; padding-top: 0; border-top: none;">
+              <strong>Percentage</strong> = (Attended &divide; Total) &times; 100<br /><br />
+              Always double-check your official college portal before skipping during exam week.
+            </p>
+          </aside>
+
+          <div class="reading-col">
+            <h2 style="font-size: 20px; font-weight: 760; letter-spacing: -0.022em; margin-bottom: 14px;">Quick questions</h2>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>
+                  How are safe skips calculated?
+                  <span class="faq-plus" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>It counts the maximum number of upcoming lectures you can miss in a row while keeping <strong>Attended &divide; (Total + Skips)</strong> at or above your target percentage.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  How many classes do I need if I am below 75%?
+                  <span class="faq-plus" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>It finds the smallest number of consecutive lectures you must attend so that <strong>(Attended + N) &divide; (Total + N)</strong> climbs back to your target or higher.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>
+                  Does this save or send my attendance anywhere?
+                  <span class="faq-plus" aria-hidden="true"></span>
+                </summary>
+                <div class="faq-answer">
+                  <p>No. Everything runs right inside your browser tab. Nothing is logged or sent anywhere.</p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>&copy; <span data-year>2026</span> ClassNode</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/download.html">Download</a>
+          <a href="/attendance-calculator.html" aria-current="page">Calculator</a>
+          <a href="/faq.html">FAQ</a>
+          <a href="/changelog.html">Changelog</a>
+          <a href="/about.html">About</a>
+          <a href="/support.html">Support</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+          <a href="/delete-data.html">Delete Data</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="/subpage.js"></script>
+    <script src="/attendance-calculator.js"></script>
+  </body>
+</html>
